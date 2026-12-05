@@ -1,5 +1,10 @@
 # Data Analysis MCP Agent
 
+![Framework: LangGraph | MCP](https://img.shields.io/badge/Framework-LangGraph%20%7C%20MCP-0078B5?style=flat)
+![API: FastAPI SSE](https://img.shields.io/badge/API-FastAPI%20SSE-E05D44?style=flat)
+![Sandbox: Docker](https://img.shields.io/badge/Sandbox-Docker-2496ED?style=flat)
+![BIRD-SQL execution accuracy: 72.73% on 55 sampled questions](https://img.shields.io/badge/BIRD--SQL%20EX-72.73%25%20%2855%20samples%29-6B9E18?style=flat)
+
 基于 **MCP（Model Context Protocol）**、**LangGraph** 与 **Docker 沙箱** 的自动化数据分析 Agent。支持只读 SQL 探索、容器级隔离 Python 统计/绘图、报错自动修复（Self-Correction）、人工审批中断恢复（Human-in-the-Loop）以及 BIRD-SQL 开源基准评测。
 
 ## 架构
